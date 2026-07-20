@@ -1,0 +1,287 @@
+{
+  "complaints": [
+    {
+      "id": "c8b418f7-fc9e-4e89-8d1e-8418ff246e7b",
+      "trackingId": "GRV-2026-000101",
+      "source": "Jansunwai Portal",
+      "rawText": "Doctor in OPD room 10 demanded 500 rupees extra fee in cash for writing the prescription and told me that otherwise I would have to wait for 4 hours.",
+      "maskedText": "Doctor in OPD room 10 demanded 500 rupees extra fee in cash for writing the prescription and told me that otherwise I would have to wait for 4 hours.",
+      "timestamp": "2026-07-18T10:15:00.000Z",
+      "status": "In Progress",
+      "assignedTo": "Finance & Billing",
+      "priority": "Critical",
+      "stage": "Department Assigned",
+      "escalationLevel": 1,
+      "patientName": "Ramesh Kumar",
+      "patientAge": 45,
+      "patientGender": "Male",
+      "patientContact": "+91-9876543210",
+      "expectedResolutionDate": "2026-07-21T10:15:00.000Z",
+      "resolutionRemarks": "",
+      "resolutionDocument": "",
+      "analysis": {
+        "category": "Bribery & Financial Corruption",
+        "department": "Finance & Billing",
+        "priority": "Critical",
+        "sentiment": "Negative",
+        "confidenceScore": 0.98,
+        "summary": "Doctor allegedly demanded a cash bribe of 500 rupees in OPD room 10 in exchange for immediate prescription writing under threat of a 4-hour delay.",
+        "keywords": ["bribe", "extra fee", "cash", "OPD", "wait"],
+        "alertRecommended": true,
+        "alertReason": "Vigilance alert: Allegations of bribery or direct financial extortion by medical staff.",
+        "isDuplicate": false
+      },
+      "history": [
+        {
+          "timestamp": "2026-07-18T10:15:00.000Z",
+          "action": "Complaint Lodged",
+          "user": "External Grievant"
+        },
+        {
+          "timestamp": "2026-07-18T10:15:02.000Z",
+          "action": "AI Analysis Completed & Automated Department Routing",
+          "user": "Gemini AI Engine"
+        },
+        {
+          "timestamp": "2026-07-18T14:30:00.000Z",
+          "action": "Status updated to In Progress, escalated to Level 1",
+          "user": "System Administrator"
+        }
+      ]
+    },
+    {
+      "id": "e4f519a8-cc8d-4f12-9c1a-8418aa246f9c",
+      "trackingId": "GRV-2026-000102",
+      "source": "Hospital Grievance Portal",
+      "rawText": "I waited six hours in the hallway for my elderly mother's MRI. The technician was extremely rude and when I asked how much longer, he simply closed the door in my face.",
+      "maskedText": "I waited six hours in the hallway for my elderly mother's MRI. The technician was extremely rude and when I asked how much longer, he simply closed the door in my face.",
+      "timestamp": "2026-07-18T15:30:00.000Z",
+      "status": "Pending",
+      "assignedTo": "Radiology",
+      "priority": "High",
+      "stage": "AI Processing",
+      "escalationLevel": 0,
+      "patientName": "Sita Devi",
+      "patientAge": 72,
+      "patientGender": "Female",
+      "patientContact": "+91-9988776655",
+      "expectedResolutionDate": "2026-07-22T15:30:00.000Z",
+      "resolutionRemarks": "",
+      "resolutionDocument": "",
+      "analysis": {
+        "category": "Long Waiting Time (Diagnostics)",
+        "department": "Radiology",
+        "priority": "High",
+        "sentiment": "Negative",
+        "confidenceScore": 0.95,
+        "summary": "Elderly patient experienced a six-hour delay for an MRI, coupled with hostile, dismissive behavior from the diagnostic technician.",
+        "keywords": ["MRI", "waiting", "technician", "rude", "six hours"],
+        "alertRecommended": false,
+        "alertReason": "",
+        "isDuplicate": false
+      },
+      "history": [
+        {
+          "timestamp": "2026-07-18T15:30:00.000Z",
+          "action": "Complaint Lodged",
+          "user": "External Grievant"
+        },
+        {
+          "timestamp": "2026-07-18T15:30:03.000Z",
+          "action": "AI Analysis Completed & Routed to Radiology",
+          "user": "Gemini AI Engine"
+        }
+      ]
+    },
+    {
+      "id": "3a7b1c9d-d3e4-4f56-a1b2-c3d4e5f6a7b8",
+      "trackingId": "GRV-2026-000103",
+      "source": "QR Code Feedback",
+      "rawText": "The nursing staff in Inpatient Ward 4 was incredibly caring during my dad's heart bypass recovery. Nurse Priya checked on him every hour. Thank you so much!",
+      "maskedText": "The nursing staff in Inpatient Ward 4 was incredibly caring during my dad's heart bypass recovery. Nurse Priya checked on him every hour. Thank you so much!",
+      "timestamp": "2026-07-19T01:45:00.000Z",
+      "status": "Resolved",
+      "assignedTo": "Administration",
+      "priority": "Low",
+      "stage": "Resolved",
+      "escalationLevel": 0,
+      "patientName": "Harish Sharma",
+      "patientAge": 63,
+      "patientGender": "Male",
+      "patientContact": "+91-9122334455",
+      "expectedResolutionDate": "2026-07-24T01:45:00.000Z",
+      "resolutionRemarks": "Thank you letter dispatched to Nurse Priya and the Ward 4 staff recognizing their stellar service.",
+      "resolutionDocument": "COMMENDATION_LTR_3021.pdf",
+      "analysis": {
+        "category": "Staff Praise & Commendation",
+        "department": "Administration",
+        "priority": "Low",
+        "sentiment": "Positive",
+        "confidenceScore": 0.97,
+        "summary": "Patient's relative expressed deep gratitude to the nursing staff of Inpatient Ward 4, specifically praising Nurse Priya for attentive care during cardiac bypass recovery.",
+        "keywords": ["nursing staff", "caring", "bypass recovery", "Nurse Priya", "grateful"],
+        "alertRecommended": false,
+        "alertReason": "",
+        "isDuplicate": false
+      },
+      "history": [
+        {
+          "timestamp": "2026-07-19T01:45:00.000Z",
+          "action": "Appreciation Logged",
+          "user": "External Grievant"
+        },
+        {
+          "timestamp": "2026-07-19T01:45:02.000Z",
+          "action": "AI Analysis Completed & Filed",
+          "user": "Gemini AI Engine"
+        },
+        {
+          "timestamp": "2026-07-19T03:00:00.000Z",
+          "action": "Resolved with official appreciation log",
+          "user": "Administration Representative"
+        }
+      ]
+    },
+    {
+      "id": "b1c2d3e4-f5a6-4b7c-8d9e-0f1a2b3c4d5e",
+      "trackingId": "GRV-2026-000104",
+      "source": "Online Complaint Submissions",
+      "rawText": "The air conditioning has been completely broken in the Pediatric ICU room 302 for 3 days. Babies are sweating and very uncomfortable. This is a severe sanitary risk.",
+      "maskedText": "The air conditioning has been completely broken in the Pediatric ICU room 302 for 3 days. Babies are sweating and very uncomfortable. This is a severe sanitary risk.",
+      "timestamp": "2026-07-17T09:00:00.000Z",
+      "status": "In Progress",
+      "assignedTo": "Facilities",
+      "priority": "Critical",
+      "stage": "Resolution In Progress",
+      "escalationLevel": 2,
+      "patientName": "Baby of Rina",
+      "patientAge": 1,
+      "patientGender": "Female",
+      "patientContact": "+91-8877665544",
+      "expectedResolutionDate": "2026-07-18T09:00:00.000Z",
+      "resolutionRemarks": "",
+      "resolutionDocument": "",
+      "analysis": {
+        "category": "Broken Equipment / Infrastructure",
+        "department": "Facilities",
+        "priority": "Critical",
+        "sentiment": "Negative",
+        "confidenceScore": 0.94,
+        "summary": "Air conditioning failure in Pediatric ICU room 302 persisting for 3 days, causing extreme discomfort and risk to vulnerable infants.",
+        "keywords": ["air conditioning", "broken", "Pediatric ICU", "PICU", "sweating"],
+        "alertRecommended": true,
+        "alertReason": "Infrastructure failure: Environmental control breakdown in highly sensitive clinical zones (PICU).",
+        "isDuplicate": false
+      },
+      "history": [
+        {
+          "timestamp": "2026-07-17T09:00:00.000Z",
+          "action": "Complaint Lodged",
+          "user": "External Grievant"
+        },
+        {
+          "timestamp": "2026-07-17T09:00:02.000Z",
+          "action": "AI Analysis Completed & Routed to Facilities",
+          "user": "Gemini AI Engine"
+        },
+        {
+          "timestamp": "2026-07-17T11:00:00.000Z",
+          "action": "Acknowledged and assigned to engineering, status 'In Progress'",
+          "user": "Facilities Desk"
+        },
+        {
+          "timestamp": "2026-07-18T09:00:00.000Z",
+          "action": "Escalated to Level 2 due to SLA breach (Exceeded 24h for PICU Priority)",
+          "user": "SLA Monitor Daemon"
+        }
+      ]
+    },
+    {
+      "id": "5f6g7h8i-9j0k-1l2m-3n4o-5p6q7r8s9t0u",
+      "trackingId": "GRV-2026-000105",
+      "source": "Social Media Mention",
+      "rawText": "Security guard at entrance refused wheelchair entry for my physically challenged grandmother, claiming the floor was freshly mopped and wheelchairs make it dirty.",
+      "maskedText": "Security guard at entrance refused wheelchair entry for my physically challenged grandmother, claiming the floor was freshly mopped and wheelchairs make it dirty.",
+      "timestamp": "2026-07-18T08:20:00.000Z",
+      "status": "Resolved",
+      "assignedTo": "Security",
+      "priority": "High",
+      "stage": "Resolved",
+      "escalationLevel": 0,
+      "patientName": "Kalyani Devi",
+      "patientAge": 80,
+      "patientGender": "Female",
+      "patientContact": "+91-9543216789",
+      "expectedResolutionDate": "2026-07-21T08:20:00.000Z",
+      "resolutionRemarks": "Security staff has been counseled and reminded that clinical accessibility overrides any housekeeping routines. Official apology shared with family.",
+      "resolutionDocument": "SECURITY_COUNSEL_LOG.pdf",
+      "analysis": {
+        "category": "Accessibility Obstruction",
+        "department": "Security",
+        "priority": "High",
+        "sentiment": "Negative",
+        "confidenceScore": 0.91,
+        "summary": "Security staff barred a wheelchair-bound elderly grandmother from entering due to housekeeping mop schedules, obstructing accessibility.",
+        "keywords": ["security guard", "wheelchair", "grandmother", "accessibility", "mopped"],
+        "alertRecommended": false,
+        "alertReason": "",
+        "isDuplicate": false
+      },
+      "history": [
+        {
+          "timestamp": "2026-07-18T08:20:00.000Z",
+          "action": "Complaint Scraped",
+          "user": "Social Media Parser"
+        },
+        {
+          "timestamp": "2026-07-18T08:20:03.000Z",
+          "action": "AI Analysis Completed & Assigned to Security",
+          "user": "Gemini AI Engine"
+        },
+        {
+          "timestamp": "2026-07-18T10:00:00.000Z",
+          "action": "Incident reviewed, Security supervisor contacted",
+          "user": "Security Manager"
+        },
+        {
+          "timestamp": "2026-07-18T16:00:00.000Z",
+          "action": "Staff reprimanded, case marked resolved",
+          "user": "Security Manager"
+        }
+      ]
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-1001",
+      "timestamp": "2026-07-18T10:15:02.000Z",
+      "actor": "System Process",
+      "action": "AI Triage Inference",
+      "details": "Processed complaint GRV-2026-000101 through Gemini. Confidence: 98%. Predicted Category: Bribery."
+    },
+    {
+      "id": "aud-1002",
+      "timestamp": "2026-07-18T14:30:00.000Z",
+      "actor": "bridhimaa32@work",
+      "action": "Manual Escalation",
+      "details": "Escalated GRV-2026-000101 to Level 1 due to anti-corruption vigilance protocol."
+    },
+    {
+      "id": "aud-1003",
+      "timestamp": "2026-07-18T15:30:03.000Z",
+      "actor": "System Process",
+      "action": "AI Triage Inference",
+      "details": "Processed complaint GRV-2026-000102. Confidence: 95%. Routed to Radiology."
+    }
+  ],
+  "departments": [
+    { "id": "radiology", "name": "Radiology", "head": "Dr. S. K. Sood", "pending": 1, "resolved": 0, "critical": 0, "avgResolutionDays": 2.4 },
+    { "id": "pharmacy", "name": "Pharmacy", "head": "Mrs. A. Verma", "pending": 0, "resolved": 0, "critical": 0, "avgResolutionDays": 1.1 },
+    { "id": "billing", "name": "Finance & Billing", "head": "Mr. R. Singhal", "pending": 1, "resolved": 0, "critical": 1, "avgResolutionDays": 3.2 },
+    { "id": "opd", "name": "OPD", "head": "Dr. Vivek Gupta", "pending": 0, "resolved": 0, "critical": 0, "avgResolutionDays": 1.5 },
+    { "id": "emergency", "name": "Emergency", "head": "Dr. Neha Sharma", "pending": 0, "resolved": 0, "critical": 0, "avgResolutionDays": 0.8 },
+    { "id": "facilities", "name": "Facilities", "head": "Engr. M. P. Singh", "pending": 1, "resolved": 0, "critical": 1, "avgResolutionDays": 2.9 },
+    { "id": "security", "name": "Security", "head": "Capt. Yashpal", "pending": 0, "resolved": 1, "critical": 0, "avgResolutionDays": 1.2 },
+    { "id": "administration", "name": "Administration", "head": "Mr. Ajay Dev", "pending": 0, "resolved": 1, "critical": 0, "avgResolutionDays": 1.8 }
+  ]
+}

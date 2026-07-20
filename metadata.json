@@ -1,0 +1,6 @@
+{
+  "name": "AI Grievance and Feedback Monitor",
+  "description": "Enterprise-level backend architectural specification, BRD, SRS, and database design for an AI-Powered Grievance and Feedback Monitor for government healthcare facilities.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

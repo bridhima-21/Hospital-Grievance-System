@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg-main: #ffffff;
+  --bg-card: #ffffff;
+  --bg-input: #f1f5f9;
+  --bg-header: #ffffff;
+  --bg-sidebar: #f8fafc;
+  --border-color: #e2e8f0;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --text-emerald: #059669;
+}
+
+.dark {
+  --bg-main: #121212;
+  --bg-card: #1e1e1e;
+  --bg-input: #121212;
+  --bg-header: #1a1a1a;
+  --bg-sidebar: #1a1a1a;
+  --border-color: #2a2a2a;
+  --text-main: #ffffff;
+  --text-muted: #a0a0a0;
+  --text-emerald: #34d399;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-theme-bg: var(--bg-main);
+  --color-theme-card: var(--bg-card);
+  --color-theme-input: var(--bg-input);
+  --color-theme-header: var(--bg-header);
+  --color-theme-sidebar: var(--bg-sidebar);
+  --color-theme-border: var(--border-color);
+  --color-theme-text: var(--text-main);
+  --color-theme-muted: var(--text-muted);
+}
+
+/* Smooth theme transition animations */
+body, div, span, p, header, footer, aside, main, input, select, textarea, button, table, tr, td, th {
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), 
+              border-color 250ms cubic-bezier(0.4, 0, 0.2, 1), 
+              color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
